@@ -1,0 +1,25 @@
+# Default run config. Paths are relative to the repo root.
+[catalog]
+dir = "examples/catalog"
+
+[retrieval]
+mode = "bm25"          # bm25 | dense | hybrid (dense and hybrid need embedding.model_path)
+top_k = 4
+
+[embedding]
+model_path = ""        # e.g. models/embeddinggemma-300m.litertlm (not committed)
+
+[generator]
+kind = "extractive"    # extractive | litert
+model_path = "models/gemma-4-E2B-it.litertlm"
+backend = "cpu"        # cpu | gpu | npu
+max_output_tokens = 192
+temperature = 0.0
+
+[prompts]
+dir = "prompts"
+
+[eval]
+dataset = "examples/eval/qa.jsonl"
+out_dir = "runs"
+seed = 0

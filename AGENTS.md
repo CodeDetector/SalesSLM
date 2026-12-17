@@ -2,7 +2,7 @@
 
 Guidance for AI coding agents (Claude Code, Codex, Copilot, Cursor, and similar) and human contributors working in this repository.
 
-> **Status:** The repository is in its initial setup phase and holds no code yet.
+> **Status:** v0.1 holds the Python core for the first use case, offline Q&A over product docs (see `README.md` and `docs/PLAN.md`).
 > Every item marked `TODO` is a placeholder. Replace it with the real decision once it is made, and keep this file current as the project grows.
 
 ---
@@ -24,7 +24,7 @@ It should also be able to run on-prem or on modest hardware.
 | CRM data extraction | Pull structured fields (contacts, budget, timeline, stage) from unstructured text. |
 | Q&A over product/pricing docs | Answer rep questions grounded in internal collateral (optionally with RAG). |
 
-`TODO:` Confirm which use cases make it into v1 and which are deferred.
+**v1 (proposed):** Q&A over product/pricing docs, offline and on-device, with RAG. Base model Gemma 4 E2B served by LiteRT-LM (INT4/mixed-precision `.litertlm`). The other use cases and fine-tuning are deferred.
 
 ### Non-goals
 
@@ -71,15 +71,18 @@ This is the intended structure. Create directories as they are needed, and updat
 ```
 SalesSLM/
 ├── AGENTS.md            # this file
-├── README.md            # human-facing overview & quickstart (TODO)
+├── README.md            # human-facing overview & quickstart
 ├── data/                # NOT committed: raw & processed datasets (gitignored)
+├── models/              # NOT committed: .litertlm model files (gitignored)
+├── docs/                # plan and design notes
+├── examples/            # synthetic catalogue and eval set (fictional brand, no real data)
 ├── src/salesslm/
 │   ├── data/            # ingestion, cleaning, PII scrubbing, formatting
 │   ├── training/        # fine-tuning scripts & configs
 │   ├── eval/            # evaluation harness, metrics, benchmark tasks
 │   ├── inference/       # model loading, prompting, generation utilities
 │   └── api/             # serving layer / integration endpoints
-├── configs/             # YAML configs for data, training, eval runs
+├── configs/             # TOML configs for data, retrieval, generation and eval runs
 ├── prompts/             # prompt templates per task
 ├── notebooks/           # exploration only; nothing production depends on these
 ├── scripts/             # CLI entry points (prepare_data, train, evaluate, serve)
@@ -95,13 +98,13 @@ SalesSLM/
 ```bash
 # Environment (proposed: Python 3.11+)
 python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"          # TODO: add pyproject.toml
 
-# Common tasks (proposed)
-python scripts/prepare_data.py --config configs/data/default.yaml
-python scripts/train.py        --config configs/train/lora_sft.yaml
-python scripts/evaluate.py     --config configs/eval/default.yaml
-python scripts/serve.py        --model <checkpoint-path>
+# Common tasks
+pip install -e ".[dev,litert]"
+salesslm-ask  --config configs/default.toml "What is the accuracy of the TG10?"
+salesslm-eval --config configs/default.toml          # extractive baseline, no model needed
+salesslm-eval --config configs/gemma4_litert.toml    # Gemma 4 E2B on LiteRT-LM
+# Planned: scripts for data prep, training (LoRA SFT) and serving
 
 # Quality checks (proposed)
 ruff check . && ruff format --check .

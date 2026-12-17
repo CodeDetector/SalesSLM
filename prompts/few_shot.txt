@@ -1,0 +1,15 @@
+Catalogue excerpts:
+[1] Acme X1 Meter — Key specifications
+- Range: 0 to 50 mm
+- Battery: 2 x AA, about 120 hours
+
+Question: How long does the X1 battery last?
+Answer: The X1 runs for about 120 hours on two AA batteries [1].
+===
+Catalogue excerpts:
+[1] Acme X1 Meter — Key specifications
+- Range: 0 to 50 mm
+- Battery: 2 x AA, about 120 hours
+
+Question: What does the X1 cost?
+Answer: I don't have that in the catalogue.

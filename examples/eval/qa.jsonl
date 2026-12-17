@@ -1,0 +1,34 @@
+{"id": "q001", "question": "How much does the UT40 weigh?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["1.3 kg"]]}
+{"id": "q002", "question": "What is the frequency range of the UT40?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["0.5 MHz"], ["20 MHz"]]}
+{"id": "q003", "question": "How long does the UT40 battery last?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["10 hours"]]}
+{"id": "q004", "question": "What IP rating does the UT40 have?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["IP66"]]}
+{"id": "q005", "question": "Does the UT40 come with a probe?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["sold separately", "not included"]]}
+{"id": "q006", "question": "Which weld sizing standards does the UT40 support?", "type": "spec", "answerable": true, "expected_products": ["VT-UT40"], "must_include": [["AWS D1.1"], ["API 5UE"]]}
+{"id": "q007", "question": "What is the measurement range of the TG10 thickness gauge?", "type": "spec", "answerable": true, "expected_products": ["VT-TG10"], "must_include": [["0.8 mm"], ["300 mm"]]}
+{"id": "q008", "question": "Can the TG10 measure through paint?", "type": "spec", "answerable": true, "expected_products": ["VT-TG10"], "must_include": [["yes", "echo-to-echo", "coatings"]]}
+{"id": "q009", "question": "What is the accuracy of the TG10?", "type": "spec", "answerable": true, "expected_products": ["VT-TG10"], "must_include": [["0.03 mm"]]}
+{"id": "q010", "question": "What batteries does the TG10 use?", "type": "spec", "answerable": true, "expected_products": ["VT-TG10"], "must_include": [["AA"]]}
+{"id": "q011", "question": "Which probe should I use with the TG10 on hot pipes?", "type": "compat", "answerable": true, "expected_products": ["VT-TG10"], "must_include": [["VT-D5HT"], ["350"]]}
+{"id": "q012", "question": "How many active elements does the PA64 have?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["32"]]}
+{"id": "q013", "question": "Does the PA64 support TFM?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["yes", "TFM"]]}
+{"id": "q014", "question": "How heavy is the PA64?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["4.8 kg"]]}
+{"id": "q015", "question": "What screen size is on the PA64?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["10.4"]]}
+{"id": "q016", "question": "Can the PA64 do TOFD?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["yes", "TOFD"]]}
+{"id": "q017", "question": "What probe comes with the PA64?", "type": "spec", "answerable": true, "expected_products": ["VT-PA64"], "must_include": [["64-element", "64 element"], ["5 MHz"]]}
+{"id": "q018", "question": "What connector do P5 probes use?", "type": "spec", "answerable": true, "expected_products": ["VT-P5"], "must_include": [["LEMO 00"]]}
+{"id": "q019", "question": "Which angle-beam probes are in the P5 series?", "type": "spec", "answerable": true, "expected_products": ["VT-P5"], "must_include": [["45"], ["60"], ["70"]]}
+{"id": "q020", "question": "Can I use P5 probes with the TG10?", "type": "compat", "answerable": true, "expected_products": ["VT-P5"], "must_include": [["not compatible", "no"]]}
+{"id": "q021", "question": "Are P5 probes compatible with the UT40?", "type": "compat", "answerable": true, "expected_products": ["VT-P5", "VT-UT40"], "must_include": [["yes", "compatible", "works with"]]}
+{"id": "q022", "question": "What is the frequency range of the ECT20?", "type": "spec", "answerable": true, "expected_products": ["VT-ECT20"], "must_include": [["10 Hz"], ["12 MHz"]]}
+{"id": "q023", "question": "Can the ECT20 measure conductivity?", "type": "spec", "answerable": true, "expected_products": ["VT-ECT20"], "must_include": [["yes", "IACS"]]}
+{"id": "q024", "question": "What is the IP rating of the ECT20?", "type": "spec", "answerable": true, "expected_products": ["VT-ECT20"], "must_include": [["IP54"]]}
+{"id": "q025", "question": "How long is the warranty on the PA64?", "type": "policy", "answerable": true, "expected_products": ["SERVICE"], "must_include": [["2-year", "2 year", "two year"]]}
+{"id": "q026", "question": "What is the warranty on probes?", "type": "policy", "answerable": true, "expected_products": ["SERVICE"], "must_include": [["6-month", "6 month", "six month"]]}
+{"id": "q027", "question": "How soon must an extended warranty be bought?", "type": "policy", "answerable": true, "expected_products": ["SERVICE"], "must_include": [["90 days"]]}
+{"id": "q028", "question": "Is training included with the PA64?", "type": "policy", "answerable": true, "expected_products": ["SERVICE", "VT-PA64"], "must_include": [["one day", "1 day", "yes"]]}
+{"id": "q029", "question": "Which is lighter, the UT40 or the ECT20?", "type": "comparison", "answerable": true, "expected_products": ["VT-UT40", "VT-ECT20"], "must_include": [["ECT20"]]}
+{"id": "q030", "question": "What is the price of the UT40?", "type": "unanswerable", "answerable": false, "expected_products": [], "must_include": []}
+{"id": "q031", "question": "When will the PA64 be delivered if I order today?", "type": "unanswerable", "answerable": false, "expected_products": [], "must_include": []}
+{"id": "q032", "question": "Does the UT40 support Bluetooth?", "type": "unanswerable", "answerable": false, "expected_products": [], "must_include": []}
+{"id": "q033", "question": "What discount can I give on five TG10 units?", "type": "unanswerable", "answerable": false, "expected_products": [], "must_include": []}
+{"id": "q034", "question": "Is the ECT20 certified for use in explosive atmospheres?", "type": "unanswerable", "answerable": false, "expected_products": [], "must_include": []}
