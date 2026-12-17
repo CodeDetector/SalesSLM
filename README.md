@@ -27,8 +27,8 @@ pip install -e ".[dev,litert]"
 salesslm-ask --show-sources "What is the accuracy of the TG10?"
 salesslm-eval
 
-# Gemma 4 E2B on-device: put gemma-4-E2B-it.litertlm (from the Hugging Face repo
-# litert-community/gemma-4-E2B-it-litert-lm, about 2.6 GB) in models/, then
+# Gemma 4 E2B on-device: download the model (about 2.6 GB) into models/, then run
+./scripts/get_model.sh
 salesslm-ask --config configs/gemma4_litert.toml
 salesslm-eval --config configs/gemma4_litert.toml
 ```

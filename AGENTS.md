@@ -24,7 +24,7 @@ It should also be able to run on-prem or on modest hardware.
 | CRM data extraction | Pull structured fields (contacts, budget, timeline, stage) from unstructured text. |
 | Q&A over product/pricing docs | Answer rep questions grounded in internal collateral (optionally with RAG). |
 
-**v1 (proposed):** Q&A over product/pricing docs, offline and on-device, with RAG. Base model Gemma 4 E2B served by LiteRT-LM (INT4/mixed-precision `.litertlm`). The other use cases and fine-tuning are deferred.
+**v1 (decided Dec 17, 2026):** Q&A over product/pricing docs, offline and on-device, with RAG. Base model Gemma 4 E2B served by LiteRT-LM (INT4/mixed-precision `.litertlm`). The other use cases and fine-tuning are deferred.
 
 ### Non-goals
 
@@ -56,10 +56,10 @@ It should also be able to run on-prem or on modest hardware.
 
 `TODO:` Fill in these decisions:
 
-- **Base model:** a small open-weights model (roughly 0.5B–8B parameters). Candidate families to evaluate: Llama, Qwen, Phi, Gemma, Mistral.
+- **Base model:** Gemma 4 E2B (`gemma-4-E2B-it.litertlm`, mixed 2/4/8-bit weights), chosen for v1. A fine-tuned model is a later step.
 - **Fine-tuning approach:** LoRA / QLoRA / full fine-tune; SFT, then optionally DPO.
 - **Frameworks:** e.g. PyTorch + Hugging Face `transformers` / `peft` / `trl`.
-- **Serving:** e.g. vLLM, llama.cpp / GGUF, or Ollama for local use.
+- **Serving:** on-device through LiteRT-LM (Python API for the laptop prototype, Android API for the app).
 - **Experiment tracking:** e.g. Weights & Biases or MLflow.
 
 ---
